@@ -10,7 +10,7 @@
 </head>
 <body>
 <header>
- <div class="logo">ascii<i>/</i>studio</div>
+ <div class="logo">ascii<i>/</i>studio</div><div class="mb" id="mb2"></div>
  <div class="seg" id="seg"><button id="bEd">Editor</button><button data-m="img" class="on">Imagen</button><button data-m="cam">En vivo</button></div>
  <div class="hb"><button id="bUp" class="t">Abrir</button><button id="bExp" class="p">Guardar PNG</button></div>
 </header>
@@ -44,11 +44,11 @@
  </aside>
 </main>
 <div id="pro" hidden>
- <div class="et"><button class="t" id="eBack">← Salir</button><button class="t" id="eUn" aria-label="Deshacer">↶</button><button class="t" id="eRe" aria-label="Rehacer">↷</button><i></i><button class="t" id="ezo" aria-label="Alejar">−</button><button class="t" id="ezl" title="Ajustar a la pantalla">100%</button><button class="t" id="ezi" aria-label="Acercar">+</button><button class="p" id="eSave">Guardar PNG</button></div>
- <div class="em"><nav id="tools"></nav><div id="cv"><div id="cw"><canvas id="vc"></canvas><canvas id="ov"></canvas></div><div id="cur"></div><div id="pop" hidden></div></div><div class="dk" id="dk"></div></div>
+ <div class="mb" id="mb"></div><div class="et"><button class="t" id="eBack">← Salir</button><button class="t" id="eUn" aria-label="Deshacer">↶</button><button class="t" id="eRe" aria-label="Rehacer">↷</button><i></i><button class="t" id="ezo" aria-label="Alejar">−</button><button class="t" id="ezl" title="Ajustar a la pantalla">100%</button><button class="t" id="ezi" aria-label="Acercar">+</button><button class="p" id="eSave">Guardar PNG</button></div>
+ <div class="em"><nav id="tools"></nav><div class="sd" id="sl"></div><div id="cv"><div id="cw"><canvas id="vc"></canvas><canvas id="ov"></canvas></div><div id="cur"></div><div id="pop" hidden></div></div><div class="sd" id="sr"><div class="dk" id="dk"></div><div class="dk" id="ly"></div></div><div id="snp"></div><div id="home" hidden></div></div>
 </div>
 <div id="toast"></div>
-<input type="file" id="file" accept="image/*" hidden>
+<input type="file" id="file" accept="image/*" hidden><input type="file" id="fe" accept="image/*" hidden>
 <script src="js/ascii.js"></script>
 <script src="js/editor.js"></script>
 </body>
